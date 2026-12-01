@@ -8,10 +8,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1977599708963940937, guid: 3c67910592f3e0d4ab4163cc99432e2a, type: 3}
+      propertyPath: m_text
+      value: X
+      objectReference: {fileID: 0}
     - target: {fileID: 2856161652080279413, guid: 3c67910592f3e0d4ab4163cc99432e2a, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: e4e6f30d4066b7549801bf9ba36101e3, type: 2}
+    - target: {fileID: 4224626489898457447, guid: 3c67910592f3e0d4ab4163cc99432e2a, type: 3}
+      propertyPath: m_text
+      value: X
+      objectReference: {fileID: 0}
     - target: {fileID: 4376185743175061897, guid: 3c67910592f3e0d4ab4163cc99432e2a, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -52,11 +60,23 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4705419302569077836, guid: 3c67910592f3e0d4ab4163cc99432e2a, type: 3}
+      propertyPath: m_text
+      value: X
+      objectReference: {fileID: 0}
     - target: {fileID: 6111209643853489158, guid: 3c67910592f3e0d4ab4163cc99432e2a, type: 3}
       propertyPath: m_Name
       value: Gate_X
       objectReference: {fileID: 0}
     - target: {fileID: 6777439377865171658, guid: 3c67910592f3e0d4ab4163cc99432e2a, type: 3}
+      propertyPath: m_text
+      value: X
+      objectReference: {fileID: 0}
+    - target: {fileID: 6894322551983633000, guid: 3c67910592f3e0d4ab4163cc99432e2a, type: 3}
+      propertyPath: m_text
+      value: X
+      objectReference: {fileID: 0}
+    - target: {fileID: 7808997305554352146, guid: 3c67910592f3e0d4ab4163cc99432e2a, type: 3}
       propertyPath: m_text
       value: X
       objectReference: {fileID: 0}
