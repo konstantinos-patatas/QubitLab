@@ -1,0 +1,99 @@
+{
+    "version": 1,
+    "name": "InteractionInputActions",
+    "maps": [
+        {
+            "name": "Controllers",
+            "id": "b9ce3f6c-8290-4b91-867a-be8e1aa3c082",
+            "actions": [
+                {
+                    "name": "Left Select",
+                    "type": "Button",
+                    "id": "3230a7c7-b5fd-4a4a-b789-2038f4b2ac59",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false,
+                    "priority": 0
+                },
+                {
+                    "name": "Right Select",
+                    "type": "Button",
+                    "id": "b86f7835-ab58-49e9-9a8f-ddb9fe51aca5",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false,
+                    "priority": 0
+                },
+                {
+                    "name": "Left Hand Select",
+                    "type": "Button",
+                    "id": "10a64e89-beaf-4764-9dca-30d571fabe77",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false,
+                    "priority": 0
+                },
+                {
+                    "name": "Right Hand Select",
+                    "type": "Button",
+                    "id": "c7cbe4d7-3540-4f83-a3d4-a75046855178",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false,
+                    "priority": 0
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "e93e0fa8-fd6f-439c-86a1-2fcb9cd34195",
+                    "path": "<XRController>{RightHand}/{GripButton}",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Right Select",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "8a3bb130-1ab6-4856-98c4-ad252144b61b",
+                    "path": "<XRController>{LeftHand}/{GripButton}",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Left Select",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "92903b9c-38fe-458d-9ee9-8ae4dd864dc0",
+                    "path": "<HandInteraction>{LeftHand}/graspFirm",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Left Hand Select",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "11639ded-6ad6-412f-ad72-487361dc5315",
+                    "path": "<HandInteraction>{RightHand}/graspFirm",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Right Hand Select",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}
