@@ -2208,7 +2208,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SlotFeedback
   ring: {fileID: 116939323}
-  lighten: 0.3
+  seatedColor: {r: 0.36, g: 1, b: 0.54, a: 1}
+  pulseSize: 1.2
+  pulseTime: 0.4
 --- !u!1 &451569723
 GameObject:
   m_ObjectHideFlags: 0
@@ -2350,6 +2352,10 @@ PrefabInstance:
       propertyPath: workZone
       value: 
       objectReference: {fileID: 1017576134}
+    - target: {fileID: 2234570562674787523, guid: d122dcd4b7b0a7444a91b28740725c63, type: 3}
+      propertyPath: type
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 3153382597541675042, guid: d122dcd4b7b0a7444a91b28740725c63, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.287
@@ -6004,7 +6010,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SlotFeedback
   ring: {fileID: 310175288}
-  lighten: 0.3
+  seatedColor: {r: 0.36, g: 1, b: 0.54, a: 1}
+  pulseSize: 1.2
+  pulseTime: 0.4
 --- !u!1 &1097419540
 GameObject:
   m_ObjectHideFlags: 0
@@ -6591,7 +6599,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SlotFeedback
   ring: {fileID: 545395200}
-  lighten: 0.3
+  seatedColor: {r: 0.36, g: 1, b: 0.54, a: 1}
+  pulseSize: 1.2
+  pulseTime: 0.4
 --- !u!1 &1184977626
 GameObject:
   m_ObjectHideFlags: 0
@@ -7583,6 +7593,10 @@ PrefabInstance:
       propertyPath: workZone
       value: 
       objectReference: {fileID: 1017576134}
+    - target: {fileID: 2234570562674787523, guid: f40bf8f84ef95884886d6b402605c95b, type: 3}
+      propertyPath: type
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3153382597541675042, guid: f40bf8f84ef95884886d6b402605c95b, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -8742,6 +8756,10 @@ PrefabInstance:
       propertyPath: workZone
       value: 
       objectReference: {fileID: 1017576134}
+    - target: {fileID: 2234570562674787523, guid: f40bf8f84ef95884886d6b402605c95b, type: 3}
+      propertyPath: type
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3153382597541675042, guid: f40bf8f84ef95884886d6b402605c95b, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.141
@@ -12565,7 +12583,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SlotFeedback
   ring: {fileID: 1131005655}
-  lighten: 0.3
+  seatedColor: {r: 0.36, g: 1, b: 0.54, a: 1}
+  pulseSize: 1.2
+  pulseTime: 0.4
 --- !u!1 &2098017461
 GameObject:
   m_ObjectHideFlags: 0

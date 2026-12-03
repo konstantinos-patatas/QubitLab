@@ -561,6 +561,7 @@ GameObject:
   - component: {fileID: 1177264378213068460}
   - component: {fileID: -8858861346672607141}
   - component: {fileID: 6043916434694792576}
+  - component: {fileID: 610958388910380392}
   m_Layer: 0
   m_Name: Gate_Base
   m_TagString: Untagged
@@ -774,6 +775,19 @@ MonoBehaviour:
   body: {fileID: 2856161652080279413}
   hoverAmount: 0.35
   heldAmount: 0.65
+--- !u!114 &610958388910380392
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6111209643853489158}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 53ae2de9480ed794393caf3aea26558f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GateToken
+  type: 0
 --- !u!1 &6869884385749198232
 GameObject:
   m_ObjectHideFlags: 0
