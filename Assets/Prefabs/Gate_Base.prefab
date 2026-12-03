@@ -559,6 +559,8 @@ GameObject:
   - component: {fileID: 4376185743175061897}
   - component: {fileID: 3548938797435915960}
   - component: {fileID: 1177264378213068460}
+  - component: {fileID: -8858861346672607141}
+  - component: {fileID: 6043916434694792576}
   m_Layer: 0
   m_Name: Gate_Base
   m_TagString: Untagged
@@ -703,7 +705,7 @@ MonoBehaviour:
   m_SmoothPosition: 0
   m_SmoothPositionAmount: 8
   m_TightenPosition: 0.1
-  m_TrackRotation: 0
+  m_TrackRotation: 1
   m_SmoothRotation: 0
   m_SmoothRotationAmount: 8
   m_TightenRotation: 0.1
@@ -740,6 +742,38 @@ MonoBehaviour:
   m_LimitAngularVelocity: 0
   m_MaxLinearVelocityDelta: 10
   m_MaxAngularVelocityDelta: 20
+--- !u!114 &-8858861346672607141
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6111209643853489158}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3930d296b925397468ca4750af12c561, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GateReturn
+  home: {fileID: 0}
+  workZone: {fileID: 0}
+  waitInZone: 10
+  waitOutside: 2.5
+  glideTime: 0.3
+--- !u!114 &6043916434694792576
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6111209643853489158}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 280bf6ad0d2d5d842b171a335bae5e1d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GateFeedback
+  body: {fileID: 2856161652080279413}
+  hoverAmount: 0.35
+  heldAmount: 0.65
 --- !u!1 &6869884385749198232
 GameObject:
   m_ObjectHideFlags: 0
