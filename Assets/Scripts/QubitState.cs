@@ -10,12 +10,13 @@ public class QubitState : MonoBehaviour
 
     // --- Settings ---
     public float turnSpeed = 600f;          // degrees per second: a full flip takes 0.3 s
-    public float strength = 1f;             // hook for V2 noise, unused in V1
+    public float strength = 1f;             // hook for V2 noise, unused in V1(if noise is added ApllyGate and strength must be modified)
 
-    // --- Results, read by the display scripts in Session 6 ---
+    // --- Results, read by the display scripts in Monitor on vr ---
     public Vector3 bloch = new Vector3(0f, 0f, 1f);
     public float probabilityZero = 1f;
     public bool measureSeated;
+    public string circuit = "";             // e.g. "H > X > _", shown on the monitor
 
     string lastContents = "";
 
@@ -28,14 +29,21 @@ public class QubitState : MonoBehaviour
         foreach (XRSocketInteractor slot in slots)
         {
             GateToken gate = GateIn(slot);
-            if (gate == null) { contents += "- "; continue; }
 
-            contents += gate.type + " ";
-            v = ApplyGate(gate.type, v);
+            string name = "_";                         // empty slot
+            if (gate != null)
+            {
+                name = gate.type.ToString();
+                v = ApplyGate(gate.type, v);
+            }
+
+            if (contents != "") contents += " > ";
+            contents += name;
         }
 
         // 2. Store the results for the display scripts(to apear on monitor).
         bloch = v;
+        circuit = contents;
         probabilityZero = (1f + v.z) / 2f;
         measureSeated = GateIn(seatM) != null; // make sure M gate is on for measure to happen
 
